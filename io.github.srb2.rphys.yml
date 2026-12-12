@@ -46,8 +46,8 @@ modules:
     sources:
       - type: git
         url: https://salsa.debian.org/miniupnp-team/miniupnpc.git
-        commit: 3ec4dde1a0a489347945fb3bd4291a8517284ddb
-        tag: debian/2.3.3-2
+        commit: f17985cfa24da90ec7a0881ff660f50247df4059
+        tag: debian/2.3.5-1
         x-checker-data:
           type: git
           tag-pattern: ^debian\/(\d.+)$
